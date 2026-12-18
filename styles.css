@@ -1,4 +1,6 @@
-img {
+img, canvas{
     width: 200px;
-    height: auto
+    height: auto;
+    margin: 10px;
+    
 }
